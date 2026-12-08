@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+.venv_test/
+
+# Credentials and sensitive information
+.env
+kaggle.json
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Local IDE settings
+.vscode/
+
+# Raw and processed data
+data/raw/
+data/processed/
+
+# Temporary organization scripts
+organizar_projeto.py
+modularizar_projeto.py
+
+# Temporary reports
+reports/notebook_inventory.txt
+
+# System files
+.DS_Store
+Thumbs.db
